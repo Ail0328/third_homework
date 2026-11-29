@@ -1,0 +1,27 @@
+[0.011s] Invoking command in '/home/rm/third_homework/build/euler_to_quaternion': CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/home/rm/third_homework/install/euler_to_quaternion:/opt/ros/humble /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion -- -j32 -l32
+[0.059s] [ 33%] [32mBuilding CXX object CMakeFiles/euler_to_quaternion_node.dir/src/euler_to_quaternion_node.cpp.o[0m
+[4.913s] [ 66%] [32m[1mLinking CXX executable euler_to_quaternion_node[0m
+[5.166s] [100%] Built target euler_to_quaternion_node
+[5.176s] Invoked command in '/home/rm/third_homework/build/euler_to_quaternion' returned '0': CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/home/rm/third_homework/install/euler_to_quaternion:/opt/ros/humble /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion -- -j32 -l32
+[5.185s] Invoking command in '/home/rm/third_homework/build/euler_to_quaternion': CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/home/rm/third_homework/install/euler_to_quaternion:/opt/ros/humble /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion
+[5.190s] -- Install configuration: ""
+[5.190s] -- Installing: /home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+[5.194s] -- Set runtime path of "/home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node" to ""
+[5.194s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/launch
+[5.194s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/launch/euler_to_quaternion.launch.py
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/package_run_dependencies/euler_to_quaternion
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/parent_prefix_path/euler_to_quaternion
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.sh
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.dsv
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.sh
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.dsv
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.bash
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.sh
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.zsh
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.dsv
+[5.195s] -- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.dsv
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/packages/euler_to_quaternion
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig.cmake
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig-version.cmake
+[5.195s] -- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.xml
+[5.196s] Invoked command in '/home/rm/third_homework/build/euler_to_quaternion' returned '0': CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/home/rm/third_homework/install/euler_to_quaternion:/opt/ros/humble /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion

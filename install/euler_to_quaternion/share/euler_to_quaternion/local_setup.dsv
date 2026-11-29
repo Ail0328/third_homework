@@ -1,0 +1,2 @@
+source;share/euler_to_quaternion/environment/ament_prefix_path.sh
+source;share/euler_to_quaternion/environment/path.sh

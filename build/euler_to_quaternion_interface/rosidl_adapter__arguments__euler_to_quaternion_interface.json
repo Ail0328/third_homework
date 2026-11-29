@@ -1,0 +1,7 @@
+{
+  "package_name": "euler_to_quaternion_interface",
+  "non_idl_tuples": [
+    "/home/rm/third_homework/src/euler_to_quaternion_interface:msg/MyEuler.msg",
+    "/home/rm/third_homework/src/euler_to_quaternion_interface:msg/MyQuaternion.msg"
+  ]
+}

@@ -1,0 +1,8 @@
+[35m[1mConsolidate compiler generated dependencies of target euler_to_quaternion_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/euler_to_quaternion_node.dir/src/euler_to_quaternion_node.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/euler_to_quaternion_node.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable euler_to_quaternion_node[0m
+[100%] Built target euler_to_quaternion_node
+-- Install configuration: ""
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+-- Set runtime path of "/home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node" to ""

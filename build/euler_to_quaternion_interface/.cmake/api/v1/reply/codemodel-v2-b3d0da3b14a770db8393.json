@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c439302ce39549bc3e4b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "euler_to_quaternion_interface__py",
+					"jsonFile" : "directory-euler_to_quaternion_interface__py-c23f6d3edb03ff9ddd7f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rm/third_homework/build/euler_to_quaternion_interface/euler_to_quaternion_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "euler_to_quaternion_interface__rs",
+					"jsonFile" : "directory-euler_to_quaternion_interface__rs-1af3a9270961079dc834.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rm/third_homework/build/euler_to_quaternion_interface/euler_to_quaternion_interface__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "euler_to_quaternion_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_euler_to_quaternion_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_euler_to_quaternion_interface_egg-1e3d72d528262de4369c.json",
+					"name" : "ament_cmake_python_build_euler_to_quaternion_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_euler_to_quaternion_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_euler_to_quaternion_interface-128e12cef509624c6bf8.json",
+					"name" : "ament_cmake_python_copy_euler_to_quaternion_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface-19d82bddb08cd3a19efd.json",
+					"name" : "euler_to_quaternion_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__cpp-733044443261f4f6719a.json",
+					"name" : "euler_to_quaternion_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "euler_to_quaternion_interface__py::@b9e0cffa9c60938dc249",
+					"jsonFile" : "target-euler_to_quaternion_interface__py-1f336282af9b51a52465.json",
+					"name" : "euler_to_quaternion_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_generator_c-b5725d2e24e0a518a6a9.json",
+					"name" : "euler_to_quaternion_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_generator_py-12c36c07be33c4ba30c4.json",
+					"name" : "euler_to_quaternion_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_c-8537195e8f3ff76e9b90.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_c__pyext-b22c0847d99483d26531.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_cpp-01cc4665e1825be52e1f.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c-05503e623a04ea051f17.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c__pyext-3dee89b21eea07ecad7e.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_fastrtps_cpp-2c098b9b64f4f026b7d1.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_introspection_c-f8fed03d5a58a5489aa0.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_introspection_c__pyext-757b597aec5594647d28.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface__rosidl_typesupport_introspection_cpp-c7bffb9e286d970bac93.json",
+					"name" : "euler_to_quaternion_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "euler_to_quaternion_interface__rs::@d174f963285f4c539712",
+					"jsonFile" : "target-euler_to_quaternion_interface__rs-22af33cb32c7348b6b26.json",
+					"name" : "euler_to_quaternion_interface__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "euler_to_quaternion_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-euler_to_quaternion_interface_uninstall-ac731e2acbe98d251609.json",
+					"name" : "euler_to_quaternion_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-4ffe5b19f57218f2c8f2.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/third_homework/build/euler_to_quaternion_interface",
+		"source" : "/home/rm/third_homework/src/euler_to_quaternion_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

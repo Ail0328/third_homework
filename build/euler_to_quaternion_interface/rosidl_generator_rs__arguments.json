@@ -1,0 +1,33 @@
+{
+  "package_name": "euler_to_quaternion_interface",
+  "output_dir": "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_generator_rs/euler_to_quaternion_interface",
+  "template_dir": "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource",
+  "idl_tuples": [
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface:msg/MyEuler.idl",
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface:msg/MyQuaternion.idl"
+  ],
+  "ros_interface_files": [
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface/msg/MyEuler.idl",
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface/msg/MyQuaternion.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../../../local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/action.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/action/rmw.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/build.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/Cargo.toml.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/lib.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/msg.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/msg/rmw.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/srv.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/srv/rmw.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/templates/msg_idiomatic.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/templates/msg_rmw.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/templates/srv_idiomatic.rs.em",
+    "/opt/ros/humble/share/rosidl_generator_rs/cmake/../resource/templates/srv_rmw.rs.em",
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface/msg/MyEuler.idl",
+    "/home/rm/third_homework/build/euler_to_quaternion_interface/rosidl_adapter/euler_to_quaternion_interface/msg/MyQuaternion.idl"
+  ],
+  "package_version": "0.0.0"
+}

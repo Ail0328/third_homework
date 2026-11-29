@@ -1,0 +1,11 @@
+source;share/euler_to_quaternion_interface/hook/cmake_prefix_path.ps1
+source;share/euler_to_quaternion_interface/hook/cmake_prefix_path.dsv
+source;share/euler_to_quaternion_interface/hook/cmake_prefix_path.sh
+source;share/euler_to_quaternion_interface/hook/ld_library_path_lib.ps1
+source;share/euler_to_quaternion_interface/hook/ld_library_path_lib.dsv
+source;share/euler_to_quaternion_interface/hook/ld_library_path_lib.sh
+source;share/euler_to_quaternion_interface/local_setup.bash
+source;share/euler_to_quaternion_interface/local_setup.dsv
+source;share/euler_to_quaternion_interface/local_setup.ps1
+source;share/euler_to_quaternion_interface/local_setup.sh
+source;share/euler_to_quaternion_interface/local_setup.zsh

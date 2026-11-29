@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target euler_to_quaternion_node[0m
+[100%] Built target euler_to_quaternion_node
+-- Install configuration: ""
+-- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+[31mCMake Error at cmake_install.cmake:66 (file):
+  file INSTALL cannot find
+  "/home/rm/third_homework/src/euler_to_quaternion/launch": No such file or
+  directory.
+
+[0m

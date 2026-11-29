@@ -1,0 +1,17 @@
+/home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/launch/euler_to_quaternion.launch.py
+/home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/package_run_dependencies/euler_to_quaternion
+/home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/parent_prefix_path/euler_to_quaternion
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.sh
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.dsv
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.sh
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.dsv
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.bash
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.sh
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.zsh
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.dsv
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.dsv
+/home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/packages/euler_to_quaternion
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig.cmake
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig-version.cmake
+/home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.xml

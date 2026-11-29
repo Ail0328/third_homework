@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "euler_to_quaternion_interface__rs",
+		"source" : "/home/rm/third_homework/build/euler_to_quaternion_interface/euler_to_quaternion_interface__rs"
+	}
+}

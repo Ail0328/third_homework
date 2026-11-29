@@ -1,0 +1,28 @@
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/euler_to_quaternion_node.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Keuler_to_quaternion_node.hpp: 没有那个文件或目录
+    1 | #include [01;31m[K"euler_to_quaternion_node.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:3:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+    3 |     [01;31m[Krclcpp[m[K::init(argc, argv);
+      |     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/euler_to_quaternion_node.dir/build.make:76：CMakeFiles/euler_to_quaternion_node.dir/src/euler_to_quaternion_node.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:4:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmake_shared[m[K’ is not a member of ‘[01m[Kstd[m[K’
+    4 |     auto node = std::[01;31m[Kmake_shared[m[K<EulerToQuaternionNode>("euler_to_quaternion");
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:1:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::make_shared[m[K’ is defined in header ‘[01m[K<memory>[m[K’; did you forget to ‘[01m[K#include <memory>[m[K’?
+  +++ |+[32m[K#include <memory>[m[K
+    1 | int main(int argc, char **argv)
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:4:34:[m[K [01;31m[Kerror: [m[K‘[01m[KEulerToQuaternionNode[m[K’ was not declared in this scope
+    4 |     auto node = std::make_shared<[01;31m[KEulerToQuaternionNode[m[K>("euler_to_quaternion");
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:5:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+    5 |     [01;31m[Krclcpp[m[K::spin(node);
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/rm/third_homework/src/euler_to_quaternion/src/main.cpp:6:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+    6 |     [01;31m[Krclcpp[m[K::shutdown();
+      |     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/euler_to_quaternion_node.dir/build.make:90：CMakeFiles/euler_to_quaternion_node.dir/src/main.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/euler_to_quaternion_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

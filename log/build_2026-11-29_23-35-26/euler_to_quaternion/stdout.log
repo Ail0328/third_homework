@@ -1,0 +1,20 @@
+[100%] Built target euler_to_quaternion_node
+-- Install configuration: ""
+-- Up-to-date: /home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/launch
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/launch/euler_to_quaternion.launch.py
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/package_run_dependencies/euler_to_quaternion
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/parent_prefix_path/euler_to_quaternion
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.sh
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/ament_prefix_path.dsv
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.sh
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/environment/path.dsv
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.bash
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.sh
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.zsh
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/local_setup.dsv
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.dsv
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/ament_index/resource_index/packages/euler_to_quaternion
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig.cmake
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/cmake/euler_to_quaternionConfig-version.cmake
+-- Installing: /home/rm/third_homework/install/euler_to_quaternion/share/euler_to_quaternion/package.xml

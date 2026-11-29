@@ -1,0 +1,4 @@
+Invoking command in '/home/rm/third_homework/build/euler_to_quaternion_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion_interface -- -j32 -l32
+Invoked command in '/home/rm/third_homework/build/euler_to_quaternion_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion_interface -- -j32 -l32
+Invoking command in '/home/rm/third_homework/build/euler_to_quaternion_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion_interface
+Invoked command in '/home/rm/third_homework/build/euler_to_quaternion_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion_interface

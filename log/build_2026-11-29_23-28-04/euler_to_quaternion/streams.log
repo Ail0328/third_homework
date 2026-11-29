@@ -1,0 +1,18 @@
+[0.010s] Invoking command in '/home/rm/third_homework/build/euler_to_quaternion': AMENT_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/third_homework/install/euler_to_quaternion_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion -- -j32 -l32
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target euler_to_quaternion_node[0m
+[0.067s] [ 33%] [32mBuilding CXX object CMakeFiles/euler_to_quaternion_node.dir/src/euler_to_quaternion_node.cpp.o[0m
+[0.068s] [ 66%] [32mBuilding CXX object CMakeFiles/euler_to_quaternion_node.dir/src/main.cpp.o[0m
+[4.848s] [100%] [32m[1mLinking CXX executable euler_to_quaternion_node[0m
+[5.105s] [100%] Built target euler_to_quaternion_node
+[5.112s] Invoked command in '/home/rm/third_homework/build/euler_to_quaternion' returned '0': AMENT_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/third_homework/install/euler_to_quaternion_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/third_homework/build/euler_to_quaternion -- -j32 -l32
+[5.118s] Invoking command in '/home/rm/third_homework/build/euler_to_quaternion': AMENT_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/third_homework/install/euler_to_quaternion_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion
+[5.122s] -- Install configuration: ""
+[5.122s] -- Installing: /home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node
+[5.126s] -- Set runtime path of "/home/rm/third_homework/install/euler_to_quaternion/lib/euler_to_quaternion/euler_to_quaternion_node" to ""
+[5.126s] [31mCMake Error at cmake_install.cmake:66 (file):
+[5.126s]   file INSTALL cannot find
+[5.126s]   "/home/rm/third_homework/src/euler_to_quaternion/launch": No such file or
+[5.126s]   directory.
+[5.126s] 
+[5.126s] [0m
+[5.127s] Invoked command in '/home/rm/third_homework/build/euler_to_quaternion' returned '1': AMENT_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/third_homework/install/euler_to_quaternion_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/third_homework/install/euler_to_quaternion_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/third_homework/build/euler_to_quaternion

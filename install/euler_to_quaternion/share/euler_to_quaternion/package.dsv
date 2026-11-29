@@ -1,0 +1,8 @@
+source;share/euler_to_quaternion/hook/cmake_prefix_path.ps1
+source;share/euler_to_quaternion/hook/cmake_prefix_path.dsv
+source;share/euler_to_quaternion/hook/cmake_prefix_path.sh
+source;share/euler_to_quaternion/local_setup.bash
+source;share/euler_to_quaternion/local_setup.dsv
+source;share/euler_to_quaternion/local_setup.ps1
+source;share/euler_to_quaternion/local_setup.sh
+source;share/euler_to_quaternion/local_setup.zsh
