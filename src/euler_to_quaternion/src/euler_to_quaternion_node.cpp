@@ -8,7 +8,7 @@ EulerToQuaternionNode::EulerToQuaternionNode(const std::string &node_name)
         tf_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
         
         
-        RCLCPP_INFO(this->get_logger(), "EulerToQuaternionNode is up and running!");
+        RCLCPP_INFO(this->get_logger(), "euler_to_quaternion is up and running!");
     }
 void EulerToQuaternionNode::callback(const euler_to_quaternion_interface::msg::MyEuler::SharedPtr msg)
     {
